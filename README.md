@@ -1,34 +1,53 @@
 
-# Statistics Portfolio
+# Hi, I'm Tariku Teferi 👋
+
+### Statistics Student | Aspiring Data Analyst
+
+I am a Statistics student at Wolkite University
+interested in statistical analysis, data science,
+research, and data-driven decision-making.
 
 ## About Me
 
-I am a Statistics student at Wolkite University interested in data analysis, statistical research, and data-driven decision-making.
+- 🎓 Statistics student at Wolkite University
+- 📊 Interested in statistical modeling and data analysis
+- 💻 Learning Python, SQL, and Power BI
+- 📈 Working with R, SPSS, SAS, and Excel
+- 🔬 Interested in statistical research and forecasting
 
-## Skills
+## Technical Skills
 
-- R
-- SPSS
-- Excel
-- SAS
-- SQL
-- Python
-- Power BI
+- **Statistical Software:** R, SPSS, SAS
+- **Programming:** R, Python
+- **Database:** SQL
+- **Data Analysis:** Excel
+- **Visualization:** Power BI
 
-## Areas of Study
+## Areas of Interest
 
 - Probability and Statistical Inference
 - Regression Analysis
 - Sampling Methods
 - Time Series Analysis
 - Categorical Data Analysis
-- Experimental Design
+- Design of Experiments
 - Statistical Computing
 
 ## Projects
 
-Projects will be added as I develop my skills and complete academic and personal data-analysis projects.
+| Project | Tools | Status |
+|---|---|---|
+| Statistical Analysis | R | Planned |
+| Regression Analysis | R | Planned |
+| Time Series Analysis | R | Planned |
+| Data Visualization | Power BI | Planned |
 
-## Goal
+## Career Goal
 
-To build practical experience in statistics and data analysis and develop a professional portfolio.
+To develop strong practical skills in statistics,
+programming, and data analytics and build a
+professional portfolio through real-world projects.
+
+## Connect With Me
+
+GitHub: https://github.com/tarikuteferi644-art
